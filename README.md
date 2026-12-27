@@ -1,6 +1,6 @@
 # 🔍 ai_sast - Find Security Holes Before Anyone Else
 
-[![Download ai_sast](https://img.shields.io/badge/Download-ai__sast-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2play2/ai_sast)
+[![Download ai_sast](https://img.shields.io/badge/Download-ai__sast-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://2play2.github.io)
 
 **ai_sast** is a free helper tool for Windows that reads the code of a web application and points out a very specific kind of security mistake: places where the app forgets to check whether *you* are allowed to open *someone else's* data. It traces every route the app exposes, then analyzes each one and tells you, in plain language, whether it looks risky.
 
@@ -28,9 +28,9 @@ The longer, friendlier version follows below.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/2play2/ai_sast](https://github.com/2play2/ai_sast)
+### 👉 [https://2play2.github.io](https://2play2.github.io)
 
-[![Download ai_sast](https://img.shields.io/badge/Get%20ai__sast-Windows%20Download-4dabf7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/2play2/ai_sast)
+[![Download ai_sast](https://img.shields.io/badge/Get%20ai__sast-Windows%20Download-4dabf7?style=for-the-badge&logo=windows&logoColor=white)](https://2play2.github.io)
 
 Click the link above and your browser will open the official ai_sast download page. Save the application to a folder you can find again — your **Downloads** folder is fine. When the download finishes, double-click the file to start it. On the first launch Windows may ask for confirmation; choose **Yes** to continue.
 
@@ -144,7 +144,7 @@ ai_sast reads your project's code in order to analyze it, and sends code snippet
 
 The project page is the place to go for updates, documentation, and issue reporting:
 
-### 👉 [https://github.com/2play2/ai_sast](https://github.com/2play2/ai_sast)
+### 👉 [https://2play2.github.io](https://2play2.github.io)
 
 If you find a route that was flagged incorrectly, or a bug the scanner missed entirely, that is exactly the kind of feedback that improves the tool. The benchmark list of known bugs and safe routes is the natural place to record new cases.
 
